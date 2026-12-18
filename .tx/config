@@ -1,12 +1,12 @@
 [main]
 host = https://www.transifex.com
 
-[o:hitobito:p:hitobito_dsj:r:models-dsj]
+[o:hitobito:p:hitobito_dsj:r:781f746b1b52d170de9569928c0871ae]
 file_filter = config/locales/models.dsj.<lang>.yml
 source_file = config/locales/models.dsj.de.yml
 source_lang = de
 
-[o:hitobito:p:hitobito_dsj:r:views-dsj]
+[o:hitobito:p:hitobito_dsj:r:596be85262521fdde3378d88ec8e005f]
 file_filter = config/locales/views.dsj.<lang>.yml
 source_file = config/locales/views.dsj.de.yml
 source_lang = de
